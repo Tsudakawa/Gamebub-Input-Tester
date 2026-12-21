@@ -1,0 +1,14 @@
+{
+  "min_firmware": "1.1.0-beta.4",
+  "metadata": {
+    "id": "Toadym.ButtonTest",
+    "name": "Gamebub Input Tester",
+    "author": "toadyM /Tools",
+    "description": "Button test Tool.",
+    "version": "0.0.1",
+    "license": "GPL-2.0"
+  },
+  "bitstreams": [
+    { "target": "gamebub_rev4", "filename": "ButtonTest.bit" }
+  ]
+}
